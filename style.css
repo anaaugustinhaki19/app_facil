@@ -1,0 +1,141 @@
+/*zera margens e define a fonte */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/*configuração geral das seções */
+.secao {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.bg-cinza {
+    background-color: #f7f7f7;
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #333333;
+    text-align: left;
+}
+
+.hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('img/capa.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+/* Estilo padrão de botão */
+.btn {
+    background-color: #3b82f6;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: #2563eb;
+}
+
+/* Organização dos Cards (Flexbox) */
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Para se ajustar no celular */
+}
+
+.card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 8px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.card h3 {
+    margin: 15px 0 10px 0;
+    color: #333333;
+}
+
+.card p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.icone-img {
+    width: 70px;           
+    height: 70px;           
+    margin-bottom: 15px;    /*espaço entre imagem e título */
+}
+
+/* Estilo dos depoimentos */
+.foto {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.depoimento {
+    font-style: italic;
+    margin-bottom: 15px;
+    color: #444444;
+}
+
+/* Chamada Final */
+.secao-cta {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.secao-cta p {
+    margin-bottom: 25px;
+    color: #666666;
+    text-align: left;
+}
+
+.botoes-cta {
+    display: flex;
+    justify-content: left;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/*rodapé*/
+footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
